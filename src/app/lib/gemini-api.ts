@@ -20,6 +20,7 @@ async function parseError(response: Response): Promise<string> {
 }
 
 export async function requestChat(prompt: string): Promise<ChatResponse> {
+  console.log('API_BASE_URL : ', API_BASE_URL)
   const response = await fetch(`${API_BASE_URL}/ai/chat`, {
     method: "POST",
     headers: {
